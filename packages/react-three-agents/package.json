@@ -2,7 +2,7 @@
   "name": "react-three-agents",
   "version": "1.0.92",
   "author": "delartifcial",
-  "license": "MIT",
+  "license": "SEE LICENSE IN ../../LICENSE",
   "description": "Reinforcement Learning Agents in React Three Fiber",
   "keywords": [
     "react",
